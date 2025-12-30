@@ -1,0 +1,20 @@
+name: "Plane Integration"
+code: "plane-integration"
+description: "Handles the creation and linking of issues in the Plane workspace."
+
+mcp_tools:
+  - plane.create_issue
+  - plane.add_issue_comment
+  - plane.update_issue
+  - plane.get_projects
+
+instructions: |
+  This tool translates the output from the Structurer agent into actual Plane objects.
+  
+  Operations:
+  - create_work_items: 
+    1. Creates a parent issue (Epic).
+    2. Creates child issues (Stories) and links them to the Epic.
+    3. Creates sub-tasks for each Story.
+  - link_context:
+    - Adds comments to created issues with links back to the original demand or relevant Wiki pages.

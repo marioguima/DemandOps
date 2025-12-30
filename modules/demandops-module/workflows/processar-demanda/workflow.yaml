@@ -1,0 +1,34 @@
+name: "Processar Demanda Completa"
+code: "processar-demanda"
+description: "Pipeline completo: Análise -> Classificação -> Validação -> Estruturação -> Publicação"
+
+steps:
+  - step: 1
+    name: "Análise Inicial"
+    agent: "analyzer"
+    prompt: "Analise a seguinte demanda e extraia os componentes principais: {{user_input}}"
+    output: "analysis_data"
+
+  - step: 2
+    name: "Classificação por Área"
+    agent: "classifier"
+    prompt: "Com base na análise {{analysis_data}}, identifique as áreas responsáveis consultando a Wiki."
+    output: "classification_data"
+
+  - step: 3
+    name: "Validação de Alinhamento"
+    agent: "validator"
+    prompt: "Valide se a demanda analisada {{analysis_data}} está alinhada com a visão do produto na Wiki."
+    output: "validation_data"
+
+  - step: 4
+    name: "Estruturação de Trabalho"
+    agent: "structurer"
+    condition: "{{validation_data.score}} > 60"
+    prompt: "Crie a estrutura de épico, histórias e tarefas para: {{analysis_data}}. Considere a classificação: {{classification_data}}."
+    output: "final_structure"
+
+  - step: 5
+    name: "Publicação no Plane"
+    tool: "plane.create_issue"
+    prompt: "Publique a estrutura gerada {{final_structure}} no projeto {{plane_project_id}} do Plane."

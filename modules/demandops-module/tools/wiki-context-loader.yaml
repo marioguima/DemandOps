@@ -1,0 +1,20 @@
+name: "Wiki Context Loader"
+code: "wiki-context-loader"
+description: "Orchestrates the retrieval of hierarchical documentation from Plane Wiki to provide agents with rich context."
+
+# This tool acts as an aggregator for Plane MCP Page tools
+mcp_tools:
+  - plane.list_pages
+  - plane.get_page_description
+  - plane.get_pages_summary
+
+instructions: |
+  When called, this tool should:
+  1. Use 'list_pages' to find pages related to the requested context (Company, Product, or Area).
+  2. For each relevant page, retrieve the full description using 'get_page_description'.
+  3. Format the collected information into a structured markdown context block for the agents.
+  
+  Available Actions:
+  - load_company_context: Loads core organogram and responsibility pages.
+  - load_product_context: Loads vision and capability pages for a specific product.
+  - load_area_context: Loads specific documentation for a functional area.

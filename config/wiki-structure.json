@@ -1,0 +1,78 @@
+{
+    "pages": [
+        {
+            "name": "Empresa Lógica",
+            "content": "<h1>Empresa Lógica</h1><p>Documentação da estrutura organizacional da empresa.</p>",
+            "children": [
+                {
+                    "name": "00 - Visão Geral",
+                    "content": "<h1>Visão Geral</h1><p>Visão geral da Empresa Lógica e sua estrutura organizacional.</p>"
+                },
+                {
+                    "name": "01 - Propósito e Princípios",
+                    "content": "<h1>Propósito e Princípios</h1><p>Propósito e princípios fundamentais da organização.</p>"
+                },
+                {
+                    "name": "02 - Organograma Lógico",
+                    "content": "<h1>Organograma Lógico</h1><p>Estrutura organizacional e áreas da empresa.</p>"
+                },
+                {
+                    "name": "03 - Modelo de Áreas",
+                    "content": "<h1>Modelo de Áreas e Responsabilidades</h1><p>Definição de áreas e suas responsabilidades.</p>",
+                    "children": [
+                        {
+                            "name": "Produto",
+                            "content": "<h2>Área de Produto</h2><p><strong>Responsabilidades:</strong></p><ul><li>Definir roadmap do produto</li><li>Priorizar features baseado em valor</li><li>Validar alinhamento com visão do produto</li><li>Gestão de backlog</li><li>Definir experiência do usuário</li></ul>"
+                        },
+                        {
+                            "name": "Engenharia de Software",
+                            "content": "<h2>Engenharia de Software</h2><p><strong>Responsabilidades:</strong></p><ul><li>Implementar features do produto</li><li>Garantir qualidade do código</li><li>Refatoração e otimização</li><li>Testes automatizados</li><li>Code review</li></ul>"
+                        },
+                        {
+                            "name": "DevOps",
+                            "content": "<h2>DevOps</h2><p><strong>Responsabilidades:</strong></p><ul><li>Infraestrutura como código</li><li>CI/CD pipelines</li><li>Monitoramento e observabilidade</li><li>Automação de deploys</li></ul>"
+                        },
+                        {
+                            "name": "QA",
+                            "content": "<h2>Quality Assurance</h2><p><strong>Responsabilidades:</strong></p><ul><li>Testes de qualidade</li><li>Automação de testes</li><li>Validação de requisitos</li><li>Garantia de qualidade</li></ul>"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Produtos",
+            "content": "<h1>Produtos</h1><p>Documentação de todos os produtos da empresa.</p>",
+            "children": [
+                {
+                    "name": "Content2Book",
+                    "content": "<h1>Content2Book</h1><p>Sistema de transformação de conteúdo em documentos profissionais.</p>",
+                    "children": [
+                        {
+                            "name": "00 - Visão do Produto",
+                            "content": "<h1>Visão do Produto</h1><p>Este produto é um sistema que transforma conteúdo textual em artefatos documentais finais com acabamento profissional, de forma automatizada, consistente e previsível, sem exigir conhecimento de design.</p><h2>O que é o produto</h2><p>Sistema que converte intenção em resultado final.</p>"
+                        },
+                        {
+                            "name": "01 - Capacidades",
+                            "content": "<h1>Capacidades do Produto</h1><p>Principais capacidades e funcionalidades do Content2Book.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Plataforma e Tecnologia",
+            "content": "<h1>Plataforma e Tecnologia</h1><p>Documentação técnica da plataforma.</p>",
+            "children": [
+                {
+                    "name": "Visão Técnica Geral",
+                    "content": "<h1>Visão Técnica</h1><p>Arquitetura e stack tecnológico da plataforma.</p>"
+                },
+                {
+                    "name": "Stack Tecnológico",
+                    "content": "<h1>Stack Tecnológico</h1><p>Tecnologias utilizadas na plataforma.</p>"
+                }
+            ]
+        }
+    ]
+}

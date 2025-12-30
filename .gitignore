@@ -1,0 +1,51 @@
+# .gitignore
+
+teste
+
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+dist/
+build/
+*.log
+
+# Plane
+plane/
+plane-data/
+
+# BMAD
+BMAD-METHOD/
+.bmad/
+
+# MCP
+mcp-servers/
+
+# Temporary
+tmp/
+temp/
+*.tmp
+
+# Secrets
+*.key
+*.pem
+config/*.secret.*

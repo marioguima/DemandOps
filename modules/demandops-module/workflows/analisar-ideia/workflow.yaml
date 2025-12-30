@@ -1,0 +1,22 @@
+name: "Analisar Ideia"
+code: "analisar-ideia"
+description: "Análise exploratória sem criação de tarefas"
+
+steps:
+  - step: 1
+    name: "Análise"
+    agent: "analyzer"
+    prompt: "Explore a ideia: {{user_input}}"
+    output: "analysis"
+
+  - step: 2
+    name: "Classificação"
+    agent: "classifier"
+    prompt: "Quais áreas seriam impactadas por {{analysis}}?"
+    output: "mapping"
+
+  - step: 3
+    name: "Viabilidade"
+    agent: "validator"
+    prompt: "Isso faz sentido para o nosso produto? Analise contra a Wiki: {{analysis}}"
+    output: "feasibility"

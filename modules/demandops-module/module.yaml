@@ -1,0 +1,22 @@
+code: demandops
+name: "DemandOps Module"
+version: "1.0.0"
+description: "Intelligent demand management module for BMAD"
+author: "DemandOps Team"
+
+config:
+  plane_workspace:
+    prompt: "Enter your Plane workspace slug:"
+    type: string
+  plane_project_id:
+    prompt: "Enter your default Plane project ID (for tasks):"
+    type: string
+  wiki_project_id:
+    prompt: "Enter your Wiki project ID (if different):"
+    type: string
+
+dependencies:
+  mcp_servers:
+    - name: "plane"
+      required: true
+      description: "Plane MCP server for interaction with Wiki and Issues"
